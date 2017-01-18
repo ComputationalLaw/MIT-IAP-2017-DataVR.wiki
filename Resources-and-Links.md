@@ -83,3 +83,5 @@
 [Starship: Enterprise Data Visualisation for the Next Generation - YouTube](https://www.youtube.com/watch?v=dgMOdzfoPgs)
 
 [StandardLaw/starship: Enterprise Data Visualisation for the Next Generation](https://github.com/StandardLaw/starship)
+
+https://github.com/DataVR/MIT-IAP-2017/wiki/Classroom-and-Learning/_edit
