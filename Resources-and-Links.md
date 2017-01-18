@@ -1,5 +1,7 @@
 # Computational Law: DataVR Module
 
+* Course Description: https://docs.google.com/document/d/1reljPcEXQR1CSgwPci0iwTRM7o9CDqnBJIpsKA8hxRY/pub
+
 **Below is an informal running collection of potentially relevant links for the upcoming January 2017 MIT/IAP Computational Law Course module on DataVR**
 
 # VR for Data Exploration
