@@ -1,5 +1,7 @@
 # MIT/IAP DATA VR MODULE
 
+## In-Person: Room E15-341 
+
 * Course Repo: https://github.com/ComputationalLaw/MIT-IAP-2017-DataVR
 * Course Page: http://datavr.xyz 
 * High Level Course Page: https://law.mit.edu/Computational-Law-Course 
