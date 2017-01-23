@@ -3,7 +3,8 @@
 * Course Repo: https://github.com/ComputationalLaw/MIT-IAP-2017-DataVR
 * Course Page: http://datavr.xyz 
 * High Level Course Page: https://law.mit.edu/Computational-Law-Course 
-* **Questions?** If you are enrolled in the course, use our GiHub issues tool and a course instructor or volunteer will reply directly: https://github.com/ComputationalLaw/MIT-IAP-2017-DataVR/issues/new
+
+**Questions?** If you are enrolled in the course, use our GiHub issues tool and a course instructor or volunteer will reply directly: https://github.com/ComputationalLaw/MIT-IAP-2017-DataVR/issues/new
 
 # Monday, January 23: DataVR
 
