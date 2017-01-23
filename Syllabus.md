@@ -37,6 +37,10 @@
 * Break into teams to develop project ideas
 * Note: Instructors, collaborators and volunteers will work with teams
 
+## Project Pitches:
+
+See: 
+
 ## 3:30-5:30pm - Rapid Project Design/Prototyping
 
 ## 5:30-5:50pm - Project updates and feedback
