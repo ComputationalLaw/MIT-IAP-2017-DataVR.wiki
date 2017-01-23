@@ -1,5 +1,5 @@
 # MIT/IAP DATA VR MODULE
-**Working Syllabus**
+**Key Links**
 
 * Course Repo: https://github.com/ComputationalLaw/MIT-IAP-2017-DataVR
 * Course Page: http://datavr.xyz 
