@@ -9,7 +9,7 @@
 # Monday, January 23: DataVR
 
 ## * 2-3pm - Talks and Tutorials
-** Live broadcast: [http://youtu.be/iKUhZAEWxWQ](http://youtu.be/iKUhZAEWxWQ)
+**Live broadcast:** [http://youtu.be/iKUhZAEWxWQ](http://youtu.be/iKUhZAEWxWQ)
 
 **Welcome & Overview:** 
 * Dazza Greenwood, Course Instructor
