@@ -10,8 +10,11 @@
 ## * 2-3pm - Talks and Tutorials
 ** Live broadcast: [http://youtu.be/iKUhZAEWxWQ](http://youtu.be/iKUhZAEWxWQ)
 
-* **Welcome & Overview: Dazza**
-* **Tutorials:**
+**Welcome & Overview:** 
+* Dazza Greenwood, Course Instructor
+
+**Tutorials:**
+
 * Amedeo: How to Use Simmetri for DataVR
 * Stephanie: How to Use A-Frame for DataVR
 
