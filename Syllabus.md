@@ -1,5 +1,9 @@
 # MIT/IAP DATA VR MODULE
 
+## Closing Session, First Day: 
+* Livecase: http://youtu.be/KXoqk7AMxi4
+* Shared Slides: https://docs.google.com/presentation/d/1cfpayqcqfT4MN50KhOHbzEFytVunJk-5fKJ03Kg8JF0/pub?start=false&loop=false&delayms=3000 
+
 ## In-Person: Room E15-341 
 
 * Course Repo: https://github.com/ComputationalLaw/MIT-IAP-2017-DataVR
