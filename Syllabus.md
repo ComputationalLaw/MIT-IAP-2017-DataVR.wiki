@@ -16,8 +16,14 @@
 
 **Tutorials:**
 
+### Simmitri
 * Amedeo: How to Use Simmetri for DataVR
+* Live wiki page with resources and more info: https://github.com/ComputationalLaw/MIT-IAP-2017-DataVR/wiki/Tools-and-Tech----Simmetri
+
+### A-Frame
+
 * Stephanie: How to Use A-Frame for DataVR
+* https://github.com/ComputationalLaw/MIT-IAP-2017-DataVR/wiki/Tools-and-Tech----A-Frame
 
 **Use Cases and Context:**
 * Hanson, et al: Potential of VR for Understanding Climate Science
