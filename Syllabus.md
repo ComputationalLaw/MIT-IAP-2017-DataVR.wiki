@@ -8,6 +8,7 @@
 # Monday, January 23: DataVR
 
 ## * 2-3pm - Talks and Tutorials
+** Live broadcast: [http://youtu.be/iKUhZAEWxWQ](http://youtu.be/iKUhZAEWxWQ)
 **Welcome & Overview: Dazza**
 * **Tutorials:**
 * Amedeo: How to Use Simmetri for DataVR
