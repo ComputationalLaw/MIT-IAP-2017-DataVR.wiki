@@ -1,14 +1,12 @@
 # MIT/IAP DATA VR MODULE
 
-## Closing Session, First Day: 
-* Livecase: http://youtu.be/KXoqk7AMxi4
 * Shared Slides: https://docs.google.com/presentation/d/1cfpayqcqfT4MN50KhOHbzEFytVunJk-5fKJ03Kg8JF0/pub?start=false&loop=false&delayms=3000 
 
 ## In-Person: Room E15-341 
 
-* Course Repo: https://github.com/ComputationalLaw/MIT-IAP-2017-DataVR
-* Course Page: http://datavr.xyz 
-* High Level Course Page: https://law.mit.edu/Computational-Law-Course 
+* Workshop GitHub Repo: https://github.com/ComputationalLaw/MIT-IAP-2017-DataVR
+* Workshop Landing Page: http://datavr.xyz 
+* Course Description: https://law.mit.edu/Computational-Law-Course 
 
 **Questions?** If you are enrolled in the course, use our GiHub issues tool and a course instructor or volunteer will reply directly: https://github.com/ComputationalLaw/MIT-IAP-2017-DataVR/issues/new
 
@@ -43,29 +41,41 @@
 
 ## Project Pitches:
 
-See: 
+* Live project scratchpad: https://docs.google.com/document/d/1vhTuu_nPTF88xpE9PtmyQuPait38ai-2PFOZs_6Wxf0/edit
 
 ## 3:30-5:30pm - Rapid Project Design/Prototyping
 
-## 5:30-5:50pm - Project updates and feedback
+## 5:45-6:15pm - Wrap Up First Day and Next Steps
 
-## 5:50-6pm - Wrap Up First Day and Next Steps
+* Team Project Presentations (YouTube Archive): http://youtu.be/CSn8TmETCuQ
+* Team Project (Slides): https://docs.google.com/presentation/d/1cfpayqcqfT4MN50KhOHbzEFytVunJk-5fKJ03Kg8JF0/pub?start=false&loop=false&delayms=3000
 
 # Tuesday, January 23: DataVR
 
-## Tentative 
-**(The following is subject to discussion end of day 1)**
+* Live Scratchpad: https://docs.google.com/document/d/1vhTuu_nPTF88xpE9PtmyQuPait38ai-2PFOZs_6Wxf0
+* Openning Session Hangout Link: http://youtu.be/CSn8TmETCuQ 
+* Closing Session Hangout Link: http://youtu.be/LJmC-AKZt6E
 
-##  2-3pm - Talks and Tutorials
-* Welcome & Recap of Yesterday and Overview of Today
-* More Tutorials and General Project Q&A
-##  3:00-5:00pm - Rapid Project Design/Prototyping
-* Small group project work
-## 5:00-5:50pm -  Project Presentations and Feedback
+##  2-2:30pm - Team Project Updates and Logistics
+* Welcome, recap and new people introductions
+* Team project updates and discussion
+* Opportunities to start or join new teams
 
-## 5:50-6pm - Thanks and Next Steps
-* Wrap Up DataVR Module,
-* Some teams may continue working on projects and demo to legal analytics module at MIT Media Lab on January 30/31.
+##  2:30-4:30pm - Rapid Project Design/Prototyping
+* Teams work on projects
+
+## 4:30pm - Pizza Break!
+
+* Thomson Reuters Innovation Lab brings pizza, beverages and other means of innovating law
+
+## 4:45-6:00pm -  Project Presentations and Feedback
+
+* Hangout Link: 
+* Project Slides: 
+
+## 5:50-6pm - (Optional) Wrap up and Next Steps
+* Thanks and Wrap Up for Data Visualization with VR Workshop Module
+* Preview of January 30 + 31 Digital Law Lecture and Discussion Sessions
 
 # Other Relevant Links and Info
 
