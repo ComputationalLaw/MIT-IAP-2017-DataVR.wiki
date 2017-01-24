@@ -70,10 +70,18 @@
 
 ## 4:45-6:00pm -  Project Presentations and Feedback
 
-* Hangout Link: 
-* Project Slides: 
+* Closing Workshop Hangout Link: http://youtu.be/LJmC-AKZt6E
 
-## 5:50-6pm - (Optional) Wrap up and Next Steps
+### Project Slides for: [Before It's Too Late](https://docs.google.com/presentation/d/1cfpayqcqfT4MN50KhOHbzEFytVunJk-5fKJ03Kg8JF0/edit#slide=id.g1a7aafe551_1_6)
+
+### Project Slides for: [ScatterViz](https://docs.google.com/presentation/d/1cfpayqcqfT4MN50KhOHbzEFytVunJk-5fKJ03Kg8JF0/edit#slide=id.g1a7aafe551_1_10)
+
+### Project Slides for: [VR Data and Education](https://docs.google.com/presentation/d/1cfpayqcqfT4MN50KhOHbzEFytVunJk-5fKJ03Kg8JF0/edit#slide=id.p)
+
+### Project Slides for: Legal Analytics Data Challenge (TBA)
+
+## 6:00-6:15pm - (Optional) Wrap up and Next Steps
+
 * Thanks and Wrap Up for Data Visualization with VR Workshop Module
 * Preview of January 30 + 31 Digital Law Lecture and Discussion Sessions
 
