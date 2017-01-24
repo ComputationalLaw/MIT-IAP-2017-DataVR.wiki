@@ -17,12 +17,17 @@
 * **Closing Hangout**: http://youtu.be/LJmC-AKZt6E
 
 ##  2-2:30pm - Team Project Updates and Logistics
-* Welcome, recap and new people introductions
-* Team project updates and discussion
-* Opportunities to start or join new teams
+* **Welcome, recap and new people introductions**
+* **Team project updates and discussion**
+* Project Slides for: [Before It's Too Late](https://docs.google.com/presentation/d/1cfpayqcqfT4MN50KhOHbzEFytVunJk-5fKJ03Kg8JF0/edit#slide=id.g1a7aafe551_1_6)
+* Project Slides for: [ScatterViz](https://docs.google.com/presentation/d/1cfpayqcqfT4MN50KhOHbzEFytVunJk-5fKJ03Kg8JF0/edit#slide=id.g1a7aafe551_1_10)
+* Project Slides for: [VR Data and Education](https://docs.google.com/presentation/d/1cfpayqcqfT4MN50KhOHbzEFytVunJk-5fKJ03Kg8JF0/edit#slide=id.p)
+
+* **Opportunities to start or join new teams**
 
 ##  2:30-4:30pm - Rapid Project Design/Prototyping
 * Teams work on projects
+* Roving mentors
 
 ## 4:30pm - Pizza Break!
 
@@ -33,12 +38,16 @@
 * Closing Workshop Hangout Link: http://youtu.be/LJmC-AKZt6E
 
 ### Project Slides for: [Before It's Too Late](https://docs.google.com/presentation/d/1cfpayqcqfT4MN50KhOHbzEFytVunJk-5fKJ03Kg8JF0/edit#slide=id.g1a7aafe551_1_6)
+* [Project Scratchpad](https://docs.google.com/document/d/1vhTuu_nPTF88xpE9PtmyQuPait38ai-2PFOZs_6Wxf0/edit#heading=h.ygck1wud0zcc)
 
 ### Project Slides for: [ScatterViz](https://docs.google.com/presentation/d/1cfpayqcqfT4MN50KhOHbzEFytVunJk-5fKJ03Kg8JF0/edit#slide=id.g1a7aafe551_1_10)
+* [Project Scratchpad](https://docs.google.com/document/d/1vhTuu_nPTF88xpE9PtmyQuPait38ai-2PFOZs_6Wxf0/edit#heading=h.i0a7y9iql4et)
 
 ### Project Slides for: [VR Data and Education](https://docs.google.com/presentation/d/1cfpayqcqfT4MN50KhOHbzEFytVunJk-5fKJ03Kg8JF0/edit#slide=id.p)
+* [Project Scratchpad](https://docs.google.com/document/d/1vhTuu_nPTF88xpE9PtmyQuPait38ai-2PFOZs_6Wxf0/edit#heading=h.mitmwmf69nwa)
 
 ### Project Slides for: Legal Analytics Data Challenge (TBA)
+* Project Scratchpad (TBA)
 
 ## 6:00-6:15pm - (Optional) Wrap up and Next Steps
 
