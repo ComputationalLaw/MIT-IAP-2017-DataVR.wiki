@@ -96,7 +96,7 @@ Amedeo Mapelli and members of his team will be on hand during the DataVR Module 
 **Welcome & Overview:** 
 * Dazza Greenwood, Course Instructor
 
-**Tutorials:**
+## Tutorials
 
 ### Simmitri
 * Amedeo: How to Use Simmetri for DataVR
