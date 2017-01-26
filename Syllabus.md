@@ -7,6 +7,7 @@
 * Workshop GitHub Repo: https://github.com/ComputationalLaw/MIT-IAP-2017-DataVR
 * Workshop Landing Page: http://datavr.xyz 
 * Course Description: https://law.mit.edu/Computational-Law-Course 
+* Workshop Photos: https://github.com/ComputationalLaw/MIT-IAP-2017-DataVR/wiki/Photos
 
 **Questions?** If you are enrolled in the course, use our GiHub issues tool and a course instructor or volunteer will reply directly: https://github.com/ComputationalLaw/MIT-IAP-2017-DataVR/issues/new
 
