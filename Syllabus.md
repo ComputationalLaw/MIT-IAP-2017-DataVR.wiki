@@ -109,9 +109,9 @@ Amedeo Mapelli and members of his team will be on hand during the DataVR Module 
 * https://github.com/ComputationalLaw/MIT-IAP-2017-DataVR/wiki/Tools-and-Tech----A-Frame
 
 **Use Cases and Context:**
-* Hanson, et al: Potential of VR for Understanding Climate Science
-* Rick: Potential of VR for Business Analysis
-* Pat: Potential of VR for Civic/Open Data
+* Hanson and Jenn: Potential of VR for Understanding Climate Science
+* Rick Gilles: Potential of VR for Business Analysis
+* Patrick McCormick: [CIVIC DATA VR - Can government use of Data VR make open, public data more accessible, useful, and impactful?](https://github.com/ComputationalLaw/MIT-IAP-2017-DataVR/raw/gh-pages/Resources/mit%20data%20vr%20jan17.pdf)
 
 ## 3-3:30 Team and Project Formation:
 **Quick round of project idea pitches**
