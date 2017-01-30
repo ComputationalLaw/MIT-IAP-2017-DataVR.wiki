@@ -1,4 +1,4 @@
-# MIT/IAP DATA VR MODULE
+# MIT/IAP Computational Law DataVR Workshop
 
 * Shared Slides: https://docs.google.com/presentation/d/1cfpayqcqfT4MN50KhOHbzEFytVunJk-5fKJ03Kg8JF0/pub?start=false&loop=false&delayms=3000 
 
